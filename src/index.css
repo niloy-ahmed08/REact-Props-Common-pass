@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+
+@utility container{
+    @apply mx-auto
+}
